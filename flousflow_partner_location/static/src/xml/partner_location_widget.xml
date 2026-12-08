@@ -5,22 +5,22 @@
             <!-- These two work on UNSAVED records: they fill the form
                  locally (coords + reverse-geocoded address) so the user can
                  satisfy required-field rules with one click, then save. -->
-            <button type="button" class="btn btn-primary" t-on-click="onGetCurrentLocation">
+            <button type="button" class="btn btn-primary" t-on-click="this.onGetCurrentLocation">
                 <i class="fa fa-location-arrow me-1"/> Get Current Location
             </button>
-            <button type="button" class="btn btn-secondary" t-on-click="onExtractLocation">
+            <button type="button" class="btn btn-secondary" t-on-click="this.onExtractLocation">
                 <i class="fa fa-magic me-1"/> Extract Location
             </button>
-            <button type="button" class="btn btn-secondary" t-on-click="onOpenLocation">
+            <button type="button" class="btn btn-secondary" t-on-click="this.onOpenLocation">
                 <i class="fa fa-external-link me-1"/> Open Location
             </button>
-            <button type="button" class="btn btn-secondary" t-on-click="onGetDirections">
+            <button type="button" class="btn btn-secondary" t-on-click="this.onGetDirections">
                 <i class="fa fa-route me-1"/> Get Directions
             </button>
-            <button type="button" class="btn btn-secondary" t-on-click="onFillAddress">
+            <button type="button" class="btn btn-secondary" t-on-click="this.onFillAddress">
                 <i class="fa fa-address-book me-1"/> Fill Address from Location
             </button>
-            <button type="button" class="btn btn-link text-danger" t-on-click="onClearLocation">
+            <button type="button" class="btn btn-link text-danger" t-on-click="this.onClearLocation">
                 <i class="fa fa-trash me-1"/> Clear Location
             </button>
         </div>
