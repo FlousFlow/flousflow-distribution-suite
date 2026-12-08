@@ -1,7 +1,8 @@
-import { Component } from "@odoo/owl";
+import { Component, useProps } from "@odoo/owl";
 import { registry } from "@web/core/registry";
 import { useService } from "@web/core/utils/hooks";
 import { _t } from "@web/core/l10n/translation";
+import { standardFieldProps } from "@web/views/fields/standard_field_props";
 
 const GEOLOCATION_OPTIONS = [
     { enableHighAccuracy: true, timeout: 8000, maximumAge: 0 },
@@ -56,6 +57,7 @@ function geolocationErrorMessage(err) {
 
 export class PartnerLocationButtons extends Component {
     static template = "flousflow_partner_location.PartnerLocationButtons";
+    props = useProps(standardFieldProps);
 
     setup() {
         this.orm = useService("orm");
